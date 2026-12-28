@@ -1,23 +1,20 @@
-# Coins-Calculator
+# Coins Calculator
 
-Calculates how many coins you need in a set of money by minimazing the amount of coins you are dispensing every time.
+A C program that works out the smallest number of US coins needed to give change.
 
-# Try it!
-You can try this and more codes by entering this link: https://bit.ly/3u5JbIH
+## How it works
 
-To test the codes first you need to enter the directory, type on the terminal:
-- cd ReneBourdeth/
+You type the amount in cents. The program takes as many quarters as fit, then dimes, nickels and pennies, and prints the total and the count of each coin.
 
-To execute Python programs type on the terminal: 
-- python3 (filename).py
+## Build and run
 
-To execute C programs type on the terminal: 
-- /make (filename)
-- ./(filename)
+Needs the [CS50 library](https://github.com/cs50/libcs50).
 
-# How it works / What it does
+```
+clang coins.c -o coins -lcs50
+./coins
+```
 
-The user inputs a given amount of change they owe and the program calculates the least number of coins that they can give.
+## Credits
 
-# More info
-- https://cs50.harvard.edu/x/2022/psets/1/cash/
+Based on the [Cash problem](https://cs50.harvard.edu/x/2022/psets/1/cash/) from Harvard's CS50x 2022.
